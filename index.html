@@ -219,11 +219,15 @@ footer p{margin-top:clamp(18px,2vw,30px)}footer p a{display:inline-block;padding
     v.addEventListener('play', () => b.textContent = 'Pause');
     v.addEventListener('pause', () => b.textContent = 'Play');
     b.setAttribute('aria-label', 'Play or pause the video');
+    v.addEventListener('click', () => { if (v.paused) { delete v.dataset.off; v.play().catch(() => {}); } });
     b.addEventListener('click', () => { if (v.paused) { delete v.dataset.off; v.play(); } else { v.dataset.off = 1; v.pause(); } });
   }
   // Card loops play on their own unless the viewer prefers less motion.
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && !e.target.dataset.off ? e.target.play().catch(() => {}) : e.target.pause()), {threshold: .4});
+    const near = new Set(), wake = () => near.forEach(v => { if (v.paused && !v.dataset.off) v.play().catch(() => {}); });
+    const seen = new IntersectionObserver(es => { es.forEach(e => { if (e.isIntersecting) near.add(e.target); else { near.delete(e.target); e.target.pause(); } }); wake(); }, {threshold: .4});
+    // Phones in power saving mode refuse to start a video until the first touch, so try again then.
+    for (const t of ['touchend', 'click']) document.addEventListener(t, wake, {passive: true});
     document.querySelectorAll('video').forEach(v => seen.observe(v));
   }
   // On the live site a film opens large, like the enlarged works; inside a preview frame the link opens YouTube.
