@@ -203,12 +203,13 @@ footer p{margin-top:clamp(18px,2vw,30px)}footer p a{display:inline-block;padding
 <figure><img data-video="img/sunflower.mp4" src="img/sunflower.jpg" alt="Nine radial dot patterns in yellow and red"><figcaption><b>Sunflower, 2019</b>p5.js. Silver Key, Scholastic Art &amp; Writing Awards</figcaption></figure>
 </div></section>
 
-<section class="paint" id="painting"><div class="intro"><div><h2>Painting and Drawing</h2><p class="meta">2020–2022. Work by hand</p></div></div>
+<section class="paint" id="painting"><div class="intro"><div><h2>Painting and Drawing</h2><p class="meta">2020–2023. Work by hand</p></div></div>
 <div class="cols">
 <figure><img loading="lazy" src="img/paint-clockwise-s.jpg" data-full="img/paint-clockwise.jpg" alt="Pencil drawing: a close-up of an old man’s wrinkled eye, with clock numerals reflected in the iris"><figcaption><b>Clockwise</b>Pencil on paper, 2022</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-stuck-on-repeat-s.jpg" data-full="img/paint-stuck-on-repeat.jpg" alt="Pencil drawing of a room seen through a round tunnel, with a desk, chair and shelves, repeating into the distance"><figcaption><b>Stuck on Repeat</b>Pencil on paper, 2021</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-revolution-s.jpg" data-full="img/paint-revolution.jpg" alt="Dark brown drawing scratched with lines, with a face half hidden by hair looking out of a torn hole"><figcaption><b>Revolution</b>Conté on paper, 2022</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-rush-hour-s.jpg" data-full="img/paint-rush-hour.jpg" alt="Oil painting of a hillside path with pale walls and lamp posts, the foreground blurred with pink and red petals"><figcaption><b>Rush Hour</b>Oil on canvas, 2022</figcaption></figure>
+<figure><img loading="lazy" src="img/paint-unfamiliarity-s.jpg" data-full="img/paint-unfamiliarity.jpg" alt="Three hexagonal oil paintings: a bookshelf-lined room, a long outdoor corridor beside bare trees, and a rusted ceiling structure seen from below"><figcaption><b>(UN)familiarity</b>Oil on three hexagonal canvases, 2023</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-forks-s.jpg" data-full="img/paint-forks.jpg" alt="Collage self-portrait: a pencil-drawn figure in a hoodie and bowler hat, the face made from pieces of famous paintings, over a background of swirling generative lines"><figcaption><b>My Chronological Forks</b>Digital collage, pencil and acrylic, 2020</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-duality-s.jpg" data-full="img/paint-duality.jpg" alt="Abstract painting of thick vertical bands in red, white, teal and blue with marbled paint"><figcaption><b>Duality</b>Oil on canvas, 2022</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-the-dip-s.jpg" data-full="img/paint-the-dip.jpg" alt="Abstract poured painting of marbled teal, peach, yellow and white"><figcaption><b>The Dip</b>Oil on canvas, 2022</figcaption></figure>
@@ -219,6 +220,11 @@ footer p{margin-top:clamp(18px,2vw,30px)}footer p a{display:inline-block;padding
 <p>A poster for the College of Architecture, Art, and Planning, where I study. Painted color is sliced into bands and shifted, and grainy, see-through letters let the surface show through.</p>
 <dl><dt>Note</dt><dd>Personal project, not an official Cornell University publication</dd></dl></div>
 <figure style="max-width:620px"><img style="height:auto" src="img/aap-poster.jpg" alt="Poster with large translucent letters AAP over bold painted curves, with the words Architecture Art Planning and Summer 2024"></figure></section>
+
+<section class="work" id="speaker" style="border-top:8px solid #000"><div><h2>Arcade Speaker</h2><p class="meta">High school. Product design</p>
+<p>A Bluetooth speaker shaped like a small arcade cabinet, designed for a classmate who acted as my client. I worked out sizes, controls and materials in isometric sketches, changed the design from the client’s feedback, then laid out the panels and built a working prototype that holds a phone as its screen.</p>
+<dl><dt>Client</dt><dd>A classmate, who asked for the light blue base and his name on top</dd><dt>Process</dt><dd>Sketches, panel layout, prototype</dd></dl></div>
+<figure style="max-width:760px"><img style="height:auto" src="img/speaker.jpg" alt="Design sheet for an arcade cabinet speaker: an isometric pencil drawing with measurements and material notes, a panel layout, and four photos of the finished light blue speaker with a joystick, buttons and a phone as the screen"></figure></section>
 
 <section class="info" id="research" style="border-top:8px solid #000"><h2>Research and Recognition</h2><div>
 <h3>A Study on the Creativity of Algorithm Art Using Artificial Intelligence</h3>
@@ -304,7 +310,7 @@ dialog [hidden]{display:none}
     $('z-text').innerHTML = cap ? cap.innerHTML : '<b>' + (img.closest('section').querySelector('h2')?.textContent || '') + '</b>';
     $('z-prev').hidden = $('z-next').hidden = set.length < 2;
   };
-  for (const sec of document.querySelectorAll('.trio,.grid,.cards,.cols,#poster,#palette')) {
+  for (const sec of document.querySelectorAll('.trio,.grid,.cards,.cols,#poster,#speaker,#palette')) {
     const imgs = [...sec.querySelectorAll('img')];
     for (const [i, img] of imgs.entries()) {
       img.dataset.zoom = ''; img.tabIndex = 0; img.setAttribute('role', 'button'); img.setAttribute('aria-label', 'Enlarge: ' + img.alt);
