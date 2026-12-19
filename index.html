@@ -214,17 +214,13 @@ footer p{margin-top:clamp(18px,2vw,30px)}footer p a{display:inline-block;padding
 <figure><img loading="lazy" src="img/paint-duality-s.jpg" data-full="img/paint-duality.jpg" alt="Abstract painting of thick vertical bands in red, white, teal and blue with marbled paint"><figcaption><b>Duality</b>Oil on canvas, 2022</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-the-dip-s.jpg" data-full="img/paint-the-dip.jpg" alt="Abstract poured painting of marbled teal, peach, yellow and white"><figcaption><b>The Dip</b>Oil on canvas, 2022</figcaption></figure>
 <figure><img loading="lazy" src="img/paint-prickle-s.jpg" data-full="img/paint-prickle.jpg" alt="Sculpture of hundreds of saved pencil stubs standing in a mound like a hedgehog, with two close-up views"><figcaption><b>A Little Prickle</b>Sculpture made from saved pencil stubs, 2022</figcaption></figure>
+<figure><img loading="lazy" src="img/paint-speaker-s.jpg" data-full="img/paint-speaker.jpg" alt="Design sheet for an arcade cabinet speaker: an isometric pencil drawing with measurements and material notes, a panel layout, and photos of the finished light blue speaker with a joystick, buttons and a phone as the screen"><figcaption><b>Arcade Speaker</b>Design sketches and working prototype, made for a classmate as client</figcaption></figure>
 </div></section>
 
 <section class="work" id="poster" ><div><h2>Cornell AAP Poster</h2><p class="meta">2024. Graphic design</p>
 <p>A poster for the College of Architecture, Art, and Planning, where I study. Painted color is sliced into bands and shifted, and grainy, see-through letters let the surface show through.</p>
 <dl><dt>Note</dt><dd>Personal project, not an official Cornell University publication</dd></dl></div>
 <figure style="max-width:620px"><img style="height:auto" src="img/aap-poster.jpg" alt="Poster with large translucent letters AAP over bold painted curves, with the words Architecture Art Planning and Summer 2024"></figure></section>
-
-<section class="work" id="speaker" style="border-top:8px solid #000"><div><h2>Arcade Speaker</h2><p class="meta">High school. Product design</p>
-<p>A Bluetooth speaker shaped like a small arcade cabinet, designed for a classmate who acted as my client. I worked out sizes, controls and materials in isometric sketches, changed the design from the client’s feedback, then laid out the panels and built a working prototype that holds a phone as its screen.</p>
-<dl><dt>Client</dt><dd>A classmate, who asked for the light blue base and his name on top</dd><dt>Process</dt><dd>Sketches, panel layout, prototype</dd></dl></div>
-<figure style="max-width:760px"><img style="height:auto" src="img/speaker.jpg" alt="Design sheet for an arcade cabinet speaker: an isometric pencil drawing with measurements and material notes, a panel layout, and four photos of the finished light blue speaker with a joystick, buttons and a phone as the screen"></figure></section>
 
 <section class="info" id="research" style="border-top:8px solid #000"><h2>Research and Recognition</h2><div>
 <h3>A Study on the Creativity of Algorithm Art Using Artificial Intelligence</h3>
@@ -310,7 +306,7 @@ dialog [hidden]{display:none}
     $('z-text').innerHTML = cap ? cap.innerHTML : '<b>' + (img.closest('section').querySelector('h2')?.textContent || '') + '</b>';
     $('z-prev').hidden = $('z-next').hidden = set.length < 2;
   };
-  for (const sec of document.querySelectorAll('.trio,.grid,.cards,.cols,#poster,#speaker,#palette')) {
+  for (const sec of document.querySelectorAll('.trio,.grid,.cards,.cols,#poster,#palette')) {
     const imgs = [...sec.querySelectorAll('img')];
     for (const [i, img] of imgs.entries()) {
       img.dataset.zoom = ''; img.tabIndex = 0; img.setAttribute('role', 'button'); img.setAttribute('aria-label', 'Enlarge: ' + img.alt);
