@@ -108,7 +108,7 @@ figcaption b{display:block}
 <style>
 .film{border-top:8px solid #000;padding:clamp(40px,5vw,76px) var(--g) clamp(52px,7vw,104px)}
 .film>h2{margin-bottom:clamp(26px,3vw,44px)}
-.films{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(20px,2.4vw,36px)}
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(20px,2.4vw,36px)}
 .four{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:18px}
 .four img{aspect-ratio:16/10}
 .films h3{font-size:24px}.films .meta{margin:4px 0 12px;font-size:15px}
@@ -135,6 +135,11 @@ figcaption b{display:block}
 .cols img{height:clamp(110px,13vw,200px);width:auto;max-width:none;background:#f2f2f2}
 .cols figcaption{font-size:14px}
 @media(max-width:620px){.cols{gap:18px 12px}.cols figcaption{font-size:12px}}
+.photo .sub{font-size:15px;font-weight:600;margin:0 0 14px}
+.photo .cols+.sub{margin-top:clamp(36px,4vw,56px)}
+.photo .cols img{height:clamp(100px,11vw,170px)}
+#collage .cols img{height:clamp(110px,16vw,240px)}
+.photo .bw img{background:#fff;outline:1px solid #e2e2e2;outline-offset:-1px}
 .cols [data-zoom]{transition:opacity .15s}.cols [data-zoom]:hover{opacity:.86}
 </style>
 <style>
@@ -159,6 +164,8 @@ footer p{margin-top:clamp(18px,2vw,30px)}footer p a{display:inline-block;margin-
 </div></section>
 
 <section class="film" id="film"><h2>Film and Animation</h2><div class="films">
+<article><div class="four"><img src="img/xing-3.jpg" alt="Title card: Responding to Xing Danwen, Ryan Seo"><img src="img/xing-45.jpg" alt="A grid of small sunset windows beside the words The city doesn’t wait for you to get out of the mental cycle"><img src="img/xing-60.jpg" alt="An orange sunset over apartment towers with the words Taking a moment to look at the"><img src="img/xing-100.jpg" alt="Window light on a wall beside the words red, orange, yellow in warm colors"></div>
+<h3>Responding to Xing Danwen</h3><p class="meta">2025. Motion graphics, 3:02</p><p>A response to the photographer Xing Danwen’s images of life in the dense city. Kinetic type and footage of apartment blocks trace how light and color shape the loneliness of urban life. Started in a course at Cornell and refined afterward.</p><a class="play" data-src="img/xing.mp4" href="img/xing.mp4">Watch the video</a></article>
 <article><div class="four"><img src="img/reverb-01.jpg" alt="The word Peripheries repeated across black"><img src="img/reverb-10.jpg" alt="Jellyfish in blue water"><img src="img/reverb-06.jpg" alt="Skiers scattered across snow"><img src="img/reverb-02.jpg" alt="A road through tall pines"></div>
 <h3>Reverberation</h3><p class="meta">2025. Video self-portrait, 3:13</p><p>Quiet landscapes meet intense sound in a portrait of the places that shaped me. Made with Premiere Pro and Processing.</p><a class="play" data-v="sOv-Qr4P6Nk" href="https://youtu.be/sOv-Qr4P6Nk">Watch the video</a></article>
 <article><div class="four"><img src="img/life-02.jpg" alt="Charcoal rings around a crosshatched sphere"><img src="img/life-03.jpg" alt="Broad crossing charcoal strokes"><img src="img/life-06.jpg" alt="A face drawn in white charcoal"><img src="img/life-08.jpg" alt="A white charcoal tree"></div>
@@ -201,6 +208,32 @@ footer p{margin-top:clamp(18px,2vw,30px)}footer p a{display:inline-block;margin-
 <figure><img src="img/particles.jpg" alt="Red, teal and cream threads stretched between points"><figcaption><b>Particles</b>Processing. Drifting points draw a line to every neighbor</figcaption></figure>
 <figure><img data-video="img/circles.mp4" src="img/circles.jpg" alt="Rings of colored dots on black"><figcaption><b>Circles</b>Rings of dots that drift, align and scatter</figcaption></figure>
 <figure><img data-video="img/sunflower.mp4" src="img/sunflower.jpg" alt="Nine radial dot patterns in yellow and red"><figcaption><b>Sunflower, 2019</b>p5.js. Silver Key, Scholastic Art &amp; Writing Awards</figcaption></figure>
+</div></section>
+
+<section class="paint photo" id="photography"><div class="intro"><div><h2>Photography</h2><p class="meta">Shot with manual cameras. Black-and-white prints made by hand in the darkroom</p></div></div>
+<h3 class="sub">Darkroom prints, black-and-white film</h3>
+<div class="cols bw">
+<figure><img loading="lazy" src="img/photo-tjaden-s.jpg" data-full="img/photo-tjaden.jpg" alt="Shadows of stair balusters falling in dark bars across a wooden newel post and a pale wall"><figcaption><b>Tjaden</b></figcaption></figure>
+<figure><img loading="lazy" src="img/photo-recursion-s.jpg" data-full="img/photo-recursion.jpg" alt="Looking straight down a stairwell, flights of stairs and railings cross diagonally, with one person climbing and another far below"><figcaption><b>Recursion</b></figcaption></figure>
+<figure><img loading="lazy" src="img/photo-botanical-s.jpg" data-full="img/photo-botanical.jpg" alt="Heavy wooden pergola beams and twisting vines, seen from below against a white sky"><figcaption><b>Botanical</b></figcaption></figure>
+<figure><img loading="lazy" src="img/photo-insight-s.jpg" data-full="img/photo-insight.jpg" alt="Two people talking on a bench, seen through the bars of an iron garden gate in front of a wavy wooden fence"><figcaption><b>Insight</b></figcaption></figure>
+<figure><img loading="lazy" src="img/photo-tunnel-vision-s.jpg" data-full="img/photo-tunnel-vision.jpg" alt="A person crouching at the mouth of a concrete culvert set into a stone wall"><figcaption><b>Tunnel Vision</b></figcaption></figure>
+</div>
+<h3 class="sub">Color, at night</h3>
+<div class="cols">
+<figure><img loading="lazy" src="img/photo-speed-racer-s.jpg" data-full="img/photo-speed-racer.jpg" alt="Looking down from a red railing onto an indoor go-kart track that curves around in tiers, the karts blurred as they race"><figcaption><b>Speed Racer</b></figcaption></figure>
+<figure><img loading="lazy" src="img/photo-stranger-s.jpg" data-full="img/photo-stranger.jpg" alt="An empty mall corridor at night, neon lights reflected on the tiled floor and one person sitting far down the hall"><figcaption><b>Stranger</b></figcaption></figure>
+<figure><img loading="lazy" src="img/photo-genz-s.jpg" data-full="img/photo-genz.jpg" alt="Two people on a bench by glass doors, beside a banner reading The Next Great Generation Is Now"><figcaption><b>GenZ</b></figcaption></figure>
+<figure><img loading="lazy" src="img/photo-mitsuwa-s.jpg" data-full="img/photo-mitsuwa.jpg" alt="The red taillights of a car in an empty parking lot, with the Manhattan skyline across the river"><figcaption><b>Mitsuwa</b></figcaption></figure>
+</div></section>
+
+<section class="paint photo" id="collage"><div class="intro"><div><h2>Collage and Print</h2><p class="meta">Cornell. Risograph prints, drawing and cut paper</p></div></div>
+<div class="cols">
+<figure><img loading="lazy" src="img/collage-architecture-s.jpg" data-full="img/collage-architecture.jpg" alt="Collage of risograph prints: the word Architecture in green on yellow, a blue window with clouds lettered Songs for Tomorrow Morning, and pink printed faces, crossed by black-and-white film strips"><figcaption><b>Architecture</b></figcaption></figure>
+<figure><img loading="lazy" src="img/collage-lonely-s.jpg" data-full="img/collage-lonely.jpg" alt="Cut-paper collage: striped wing-like shapes, a printed line reading This is a story about a lonely, lonely man, the numbers 2 3 4 5 drawn in pen, and a black hand reaching up beside a line drawing of a figure"><figcaption><b>Untitled</b></figcaption></figure>
+<figure><img loading="lazy" src="img/collage-fever-s.jpg" data-full="img/collage-fever.jpg" alt="The word Fever painted in black on a red printed shape, above a pen drawing of a face broken into hatched triangles and patches of color"><figcaption><b>Fever</b></figcaption></figure>
+<figure><img loading="lazy" src="img/collage-fact-check-s.jpg" data-full="img/collage-fact-check.jpg" alt="A drawn bottle pours ribbons of colored pencil and pen patterns, with paper labels reading Fact and Check over a red printed hand"><figcaption><b>Fact Check</b></figcaption></figure>
+<figure><img loading="lazy" src="img/collage-question-s.jpg" data-full="img/collage-question.jpg" alt="Pencil drawings of overlapping rounded boxes, with a red question mark and a pixelated red and blue risograph print tucked beneath"><figcaption><b>Untitled</b></figcaption></figure>
 </div></section>
 
 <section class="paint" id="painting"><div class="intro"><div><h2>Painting and Drawing</h2><p class="meta">2020–2023. Work by hand</p></div></div>
@@ -259,11 +292,13 @@ footer p{margin-top:clamp(18px,2vw,30px)}footer p a{display:inline-block;margin-
     for (const a of document.querySelectorAll('.play')) a.addEventListener('click', e => {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
-      const art = a.closest('article'), f = document.createElement('iframe'), $ = id => document.getElementById(id);
+      const art = a.closest('article'), $ = id => document.getElementById(id);
+      let f;
+      if (a.dataset.src) { f = document.createElement('video'); f.src = a.dataset.src; f.controls = f.autoplay = f.playsInline = true; f.className = 'player'; }
+      else { f = document.createElement('iframe'); f.allow = 'autoplay; fullscreen; picture-in-picture'; f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.v + '?autoplay=1&rel=0'; }
       f.title = art.querySelector('h3').textContent;
-      f.allow = 'autoplay; fullscreen; picture-in-picture'; f.allowFullscreen = true;
-      f.referrerPolicy = 'strict-origin-when-cross-origin';
-      f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.v + '?autoplay=1&rel=0';
       $('z-view').replaceChildren(f);
       $('z-text').innerHTML = '<b>' + f.title + '</b>' + art.querySelector('.meta').textContent;
       $('z-prev').hidden = $('z-next').hidden = true;
@@ -283,7 +318,7 @@ dialog button{min-height:48px;padding:0 18px;border:0;background:#000;color:#fff
 dialog button:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
 .zbar{display:flex;justify-content:space-between;padding:4px calc(var(--g) - 18px)}
 .zview{display:flex;align-items:center;justify-content:center;min-height:0;padding:0 var(--g);overflow:hidden}
-.zview iframe{width:min(100%,calc((100vh - 160px)*16/9));aspect-ratio:16/9;border:0;background:#000}
+.zview iframe,.zview video{width:min(100%,calc((100vh - 160px)*16/9));aspect-ratio:16/9;border:0;background:#000}
 .zview>img,.zview>video{width:100%;height:100%;min-height:0;object-fit:contain}
 .zcap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;min-height:84px;padding:12px var(--g) 18px}
 .zcap b{display:block;font-size:20px}
